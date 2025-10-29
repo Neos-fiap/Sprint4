@@ -7,4 +7,7 @@ Carlos Goes RM:562389
   Codigo Utilizado
   https://www.notion.so/Python-29b26317a7008060912ad850e2a76c19
 </div>
+<div>
+  Video do codigo Rodando (https://youtu.be/ug7Daof5quY)
+</div>
 
